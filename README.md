@@ -8,18 +8,19 @@ This page is where EmberOS gets its updates. EmberOS checks it by itself and sho
 
 EmberOS 2.9 can't update itself yet, so do this once on Windows:
 
-1. Download **Update-EmberOS.exe** from the [latest release](../../releases/latest).
+1. Download **[Update-EmberOS.exe](../../raw/main/Update-EmberOS.exe)**.
 2. Plug in your EmberOS USB drive and run Update-EmberOS.exe.
 3. Click **Update**. When it says Done, start the computer from the USB drive as usual.
 
 After that, EmberOS updates itself.
 
-## What is in each release
+## What is here
 
 | File | What it is |
 | --- | --- |
 | `latest.json` | The list EmberOS reads: version, what's new, and each file's size and SHA-256 |
-| `SYSTEM.SFS` | The EmberOS system |
+| `vX.Y/` | The files of each version |
+| `SYSTEM.SFS.000`, `.001`… | The EmberOS system, in 95 MB parts |
 | `VMLINUZ`, `INITRD` | The start-up files |
 | `VERSION.TXT` | The version number |
 | `Update-EmberOS.exe` | Updates a USB drive from Windows |
