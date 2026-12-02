@@ -1,32 +1,32 @@
 {
- "version": "2.10",
- "notes": "A new EmberOS desktop with a launcher you can type into, a real Settings app, a calmer mouse, the right time (so claude.ai works), VS Code and a proper Terminal for coding, and one-click updates.",
+ "version": "2.11",
+ "notes": "New: the Ember Store. Get Spotify, Discord, Steam, Minecraft, Word, Excel, PowerPoint and more with one click. More settings: Power and battery, Storage, Accessibility, night light and key repeat.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.10/SYSTEM.SFS",
-   "size": 618049536,
-   "sha256": "d41216855ceae0d5f0979396930c155a6ec352ebead467c8d3bad283a87faa6f",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.11/SYSTEM.SFS",
+   "size": 618094592,
+   "sha256": "501297736f6dab08ab6e21bb5bba25cf7c1b48af05e18590c725b3154aecb008",
    "parts": 7,
    "part_size": 99614720
   },
   {
    "name": "VMLINUZ",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.10/VMLINUZ",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.11/VMLINUZ",
    "size": 12179392,
    "sha256": "f080f76ab2012d27d408635dab803f4cda43f706639c8f98515702762df60b2d"
   },
   {
    "name": "INITRD",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.10/INITRD",
-   "size": 11032505,
-   "sha256": "fb2d32ab21c657a0c452b50d9ab4c9aa1205d4953a1dd76d780a0e087866d1f0"
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.11/INITRD",
+   "size": 11032993,
+   "sha256": "735323f5c1548d765873772d1a98007fa475d2421d68e0e3ae2d33dfec695756"
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.10/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.11/VERSION.TXT",
    "size": 5,
-   "sha256": "c90500b9a35688f7092f876698d36e783c172d70b9f61994b13ced76db3b73ad"
+   "sha256": "dca2f7433ef3ab74a37690c36f3e16a769e6599f08421739894da0bbfc7ae39f"
   }
  ]
 }
