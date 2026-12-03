@@ -1,12 +1,12 @@
 {
- "version": "2.11",
- "notes": "New: the Ember Store. Get Spotify, Discord, Steam, Minecraft, Word, Excel, PowerPoint and more with one click. More settings: Power and battery, Storage, Accessibility, night light and key repeat.",
+ "version": "2.12",
+ "notes": "New: Ember AI, your built-in assistant. Click the sparkle on the taskbar or press Windows key + C. It can tidy your folders, open apps, change settings and install apps, and it asks before deleting anything. Also: a Recycle Bin, Alt+Tab, Windows key shortcuts and Print Screen.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.11/SYSTEM.SFS",
-   "size": 618094592,
-   "sha256": "501297736f6dab08ab6e21bb5bba25cf7c1b48af05e18590c725b3154aecb008",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.12/SYSTEM.SFS",
+   "size": 624975872,
+   "sha256": "ce456d6ee60248de3caba5fa271296424b820cb00e8bd55cb93d235118fca9bc",
    "parts": 7,
    "part_size": 99614720
   },
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.11/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.12/VERSION.TXT",
    "size": 5,
-   "sha256": "dca2f7433ef3ab74a37690c36f3e16a769e6599f08421739894da0bbfc7ae39f"
+   "sha256": "741c40a1d68a06d5749a2f2faf219578aee9c9e75cd7df96026fae3788204eac"
   }
  ]
 }
