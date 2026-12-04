@@ -1,12 +1,12 @@
 {
- "version": "2.14",
- "notes": "Smooth animations and soft shadows on windows, window previews when you hover an app on the taskbar, a new Media Player for your videos and music, and copy, cut, paste and drag in Files and on the desktop (Ctrl+C, Ctrl+X, Ctrl+V).",
+ "version": "2.15",
+ "notes": "Alt+Tab with window pictures, Task View (Windows key + Tab), a snipping tool (Windows key + Shift + S), emoji (Windows key + .) and clipboard history (Windows key + V). Files can now search, sort, show details, zip and unzip. New: EmberOS keeps older versions of your files by itself, so you can get back an old copy or a deleted file (right-click > Previous versions).",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.14/SYSTEM.SFS",
-   "size": 695095296,
-   "sha256": "473c0df2643e69ea0af3fe8e1109693104a4e39da0f966eb1eae1687a777afe6",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.15/SYSTEM.SFS",
+   "size": 695152640,
+   "sha256": "0c620e80f5b7a974a415c6ddfd7bdc4850840b6149746accaa4432a2676a154b",
    "parts": 7,
    "part_size": 99614720
   },
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.14/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.15/VERSION.TXT",
    "size": 5,
-   "sha256": "e6379e54fc877ecfc526bd9b5a5791f8cc07e7aff7a8eb33b12b1bd0094147b1"
+   "sha256": "a631b9eb7fd0ad1ebcd130a12a203a4a0d6664d089165132f625ccb503de001e"
   }
  ]
 }
