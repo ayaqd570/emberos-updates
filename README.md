@@ -27,3 +27,6 @@ After that, EmberOS updates itself.
 
 Google Chrome and VS Code are not included: EmberOS downloads them from Google and
 Microsoft when you first open them.
+
+Since 2.16 the system includes Wine 11 (LGPL, from WineHQ) and DXVK (zlib license, from Debian) so
+Windows games run; Wine Mono and Wine Gecko are downloaded from WineHQ the first time Games is set up.
