@@ -1,12 +1,12 @@
 {
- "version": "2.17",
- "notes": "Desktops like Windows (Windows key + Ctrl + D for a new one, Windows key + Tab to see them all), Widgets with the weather, calendar, a focus timer and a sticky note (Windows key + W, or the weather at the bottom left), and Night light that turns on by itself in the evening.",
+ "version": "2.18",
+ "notes": "Apps like Chrome and Claude no longer close by themselves when you switch away: EmberOS now makes extra room in memory, and tells you if it ever has to close an app.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.17/SYSTEM.SFS",
-   "size": 838889472,
-   "sha256": "fe3ace5c5ee985671e925d800da38f8a44eadf25d29062b8508759f5f6b4d898",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.18/SYSTEM.SFS",
+   "size": 838893568,
+   "sha256": "3f603e024374c368eb9da3210b262c1fe36fd6ff63d42ee31e4506960b71d42b",
    "parts": 9,
    "part_size": 99614720
   },
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.17/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.18/VERSION.TXT",
    "size": 5,
-   "sha256": "d408c9ec0b44e4aaf08e0503d301b0a5090174a40f1dd6b2429f165f9527e050"
+   "sha256": "19fc884fdacafbf838bd74d8e6d0c1d9fc3fec84f99b58323b8dd92cc45d9280"
   }
  ]
 }
