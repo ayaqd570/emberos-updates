@@ -1,12 +1,12 @@
 {
- "version": "2.13",
- "notes": "EmberOS feels more like a real computer: new Photos, Notepad, Calculator and Task Manager apps (Ctrl+Shift+Esc), pop-up notifications with a notification center (click the clock), snap windows side by side (drag to an edge or Windows key + arrows), desktop icons, a lock screen with an optional PIN (Windows key + L) and recent files in Start.",
+ "version": "2.14",
+ "notes": "Smooth animations and soft shadows on windows, window previews when you hover an app on the taskbar, a new Media Player for your videos and music, and copy, cut, paste and drag in Files and on the desktop (Ctrl+C, Ctrl+X, Ctrl+V).",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.13/SYSTEM.SFS",
-   "size": 625057792,
-   "sha256": "39236896cf11929a3dd42fe7bbb2b7030db30acaaba19cd0f197806cc39d9787",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.14/SYSTEM.SFS",
+   "size": 695095296,
+   "sha256": "473c0df2643e69ea0af3fe8e1109693104a4e39da0f966eb1eae1687a777afe6",
    "parts": 7,
    "part_size": 99614720
   },
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.13/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.14/VERSION.TXT",
    "size": 5,
-   "sha256": "fafa5ccd3b720dc7258eb8d67c143ac5cdc00e42f5a60a1840f733b124c896c0"
+   "sha256": "e6379e54fc877ecfc526bd9b5a5791f8cc07e7aff7a8eb33b12b1bd0094147b1"
   }
  ]
 }
