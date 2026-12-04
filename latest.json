@@ -1,12 +1,12 @@
 {
- "version": "2.16",
- "notes": "Play Windows games on EmberOS. New Games app: click Get ready once, then double-click a setup file or a game's .exe, or add it in Games. DirectX 9 to 12 games, game controllers and Windows games on Steam play too, and games get their own space on your USB drive that grows as needed. Also fixes Wi-Fi dropping right after you connect.",
+ "version": "2.17",
+ "notes": "Desktops like Windows (Windows key + Ctrl + D for a new one, Windows key + Tab to see them all), Widgets with the weather, calendar, a focus timer and a sticky note (Windows key + W, or the weather at the bottom left), and Night light that turns on by itself in the evening.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.16/SYSTEM.SFS",
-   "size": 838823936,
-   "sha256": "dab14f3b125705a565fb9ea8a4299d1dc6e9b72a8b0fef6c2a45418c1a40a0f1",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.17/SYSTEM.SFS",
+   "size": 838889472,
+   "sha256": "fe3ace5c5ee985671e925d800da38f8a44eadf25d29062b8508759f5f6b4d898",
    "parts": 9,
    "part_size": 99614720
   },
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.16/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.17/VERSION.TXT",
    "size": 5,
-   "sha256": "b258b2dde795eacbc1c3f548285cf5297b303c71b52107870437ff4979cea9b8"
+   "sha256": "d408c9ec0b44e4aaf08e0503d301b0a5090174a40f1dd6b2429f165f9527e050"
   }
  ]
 }
