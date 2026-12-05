@@ -1,12 +1,12 @@
 {
- "version": "2.17",
- "notes": "Desktops like Windows (Windows key + Ctrl + D for a new one, Windows key + Tab to see them all), Widgets with the weather, calendar, a focus timer and a sticky note (Windows key + W, or the weather at the bottom left), and Night light that turns on by itself in the evening.",
+ "version": "2.19",
+ "notes": "Ember AI can now use your computer: \"turn the volume up\", \"open YouTube\", \"get me a Gemini key\" (it picks the key up as soon as you copy it), and it can click and type for you. New in Settings > Ember AI: let Claude help on this PC. Also: apps like Chrome no longer close by themselves when you switch away.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.17/SYSTEM.SFS",
-   "size": 838889472,
-   "sha256": "fe3ace5c5ee985671e925d800da38f8a44eadf25d29062b8508759f5f6b4d898",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.19/SYSTEM.SFS",
+   "size": 838918144,
+   "sha256": "5ff73278a6e58a710137d26b7bcbd089006458637f7a5c62a6e070faaf52c5e3",
    "parts": 9,
    "part_size": 99614720
   },
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.17/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.19/VERSION.TXT",
    "size": 5,
-   "sha256": "d408c9ec0b44e4aaf08e0503d301b0a5090174a40f1dd6b2429f165f9527e050"
+   "sha256": "0c2c8deb012655f3a23a24c5b91d82d6c0dfa2edaaab5827f482abe9cfed15a0"
   }
  ]
 }
