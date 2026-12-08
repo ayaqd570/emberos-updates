@@ -1,13 +1,13 @@
 {
- "version": "2.17",
- "notes": "Desktops like Windows (Windows key + Ctrl + D for a new one, Windows key + Tab to see them all), Widgets with the weather, calendar, a focus timer and a sticky note (Windows key + W, or the weather at the bottom left), and Night light that turns on by itself in the evening.",
+ "version": "2.21",
+ "notes": "Bigger close, minimise and maximise buttons, 7 new wallpapers (Settings > Personalize), Bluetooth (quick settings and Settings), a Chess Lab you can play offline, a better Files app with drives and a preview, Terminal tabs and splits, more coding tools in the Store, and Ember AI can run on this PC with no internet (Settings > Ember AI). Apps no longer close when memory runs out, and Chrome comes back with your tabs.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.17/SYSTEM.SFS",
-   "size": 838889472,
-   "sha256": "fe3ace5c5ee985671e925d800da38f8a44eadf25d29062b8508759f5f6b4d898",
-   "parts": 9,
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.21/SYSTEM.SFS",
+   "size": 944406528,
+   "sha256": "9d3d13920fd84bd00847976b441d0b922e1889dd8643c70ac5a045c6fe51026a",
+   "parts": 10,
    "part_size": 99614720
   },
   {
@@ -18,15 +18,15 @@
   },
   {
    "name": "INITRD",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.11/INITRD",
-   "size": 11032993,
-   "sha256": "735323f5c1548d765873772d1a98007fa475d2421d68e0e3ae2d33dfec695756"
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.20/INITRD",
+   "size": 12022888,
+   "sha256": "e8609000e65493058d3768fbe263019c2a3c76c5186ca0d028db87d24340a587"
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.17/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.21/VERSION.TXT",
    "size": 5,
-   "sha256": "d408c9ec0b44e4aaf08e0503d301b0a5090174a40f1dd6b2429f165f9527e050"
+   "sha256": "744d71c0d4afb0370836df460b50aa6942899dbd2eb07e0c25756db1e1e6cb65"
   }
  ]
 }
