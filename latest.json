@@ -1,13 +1,13 @@
 {
- "version": "2.23",
- "notes": "Windows-style Spotlight wallpapers with a new photo every day. Claude and Duolingo are real apps with their own windows and icons. A volume bar shows when you press the volume keys. EmberOS asks for your PIN when it starts, after the screen turns off and when the PC sleeps. Settings can restart the PC into Windows. Text is sized for your screen like Windows. Taskbar previews stay open so you can close several windows. A new Pixel Lab that works with the mouse. Chess Lab opens on a home screen with Play, Puzzles and Game Review. Plus Dev Home for coding, Windows programs in Start, and PowerShell and Command Prompt in the Terminal.",
+ "version": "2.24",
+ "notes": "Talk to Ember AI: say \"Hey Ember\" any time, or press Windows + H, and it answers out loud. It works on this PC without internet. Drag Ember AI anywhere, make it bigger or smaller, or minimize it to a small bubble that stays out of your way. Add your Brother printer (or any printer on your Wi-Fi or USB) in Settings > Printers, and print from Chrome, Notepad, Photos and Files. Google Voice, BookScout and TeenWork are in Ember Store and open in their own app windows. Also includes everything in 2.23.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.23/SYSTEM.SFS",
-   "size": 951496704,
-   "sha256": "b1fd741fcc20ed35cd2e88f801f853a1180a450252e4e0f1ea146d392d8298dd",
-   "parts": 10,
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.24/SYSTEM.SFS",
+   "size": 1112104960,
+   "sha256": "dcfed47256c381f53ab6fc29b533d8db502748c9e15e5b2c90f6ded73ef45f64",
+   "parts": 12,
    "part_size": 99614720
   },
   {
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.23/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.24/VERSION.TXT",
    "size": 5,
-   "sha256": "4c2d7fdbf0c523fe3bd2abe1fc6547a943f30ee28e26916d37ed6f6f7c6e8ef8"
+   "sha256": "c7a39efbc03b98258f15e69e3c4f3619160d7be695440c84d163699bf21f8356"
   }
  ]
 }
