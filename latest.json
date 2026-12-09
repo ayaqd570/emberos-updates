@@ -1,12 +1,12 @@
 {
- "version": "2.21",
- "notes": "Bigger close, minimise and maximise buttons, 7 new wallpapers (Settings > Personalize), Bluetooth (quick settings and Settings), a Chess Lab you can play offline, a better Files app with drives and a preview, Terminal tabs and splits, more coding tools in the Store, and Ember AI can run on this PC with no internet (Settings > Ember AI). Apps no longer close when memory runs out, and Chrome comes back with your tabs.",
+ "version": "2.22",
+ "notes": "Snap layouts: put windows in halves, thirds or quarters (press Windows + Z, or drag a window to a corner), and EmberOS offers your other windows to fill the rest. A new Clock app with alarms, timers, a stopwatch, world clock and focus sessions. Record your screen with Windows + Alt + R. Start now finds your files and answers things like \"5 km in miles\" or \"time in Tokyo\". Settings has a search box, and you can pick apps that open when EmberOS starts. Ember AI can set timers and alarms and arrange your windows.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.21/SYSTEM.SFS",
-   "size": 944406528,
-   "sha256": "9d3d13920fd84bd00847976b441d0b922e1889dd8643c70ac5a045c6fe51026a",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.22/SYSTEM.SFS",
+   "size": 944713728,
+   "sha256": "a6faf2476192a212b8205a0a551d097f5b6dd86699441c0e29dabce5b3132902",
    "parts": 10,
    "part_size": 99614720
   },
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.21/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.22/VERSION.TXT",
    "size": 5,
-   "sha256": "744d71c0d4afb0370836df460b50aa6942899dbd2eb07e0c25756db1e1e6cb65"
+   "sha256": "956d8634f5c41d1718d4ce401bbc261956df941ec5524225d3d7d31f479e2a49"
   }
  ]
 }
