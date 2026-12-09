@@ -1,12 +1,12 @@
 {
- "version": "2.24",
- "notes": "Talk to Ember AI: say \"Hey Ember\" any time, or press Windows + H, and it answers out loud. It works on this PC without internet. Drag Ember AI anywhere, make it bigger or smaller, or minimize it to a small bubble that stays out of your way. Add your Brother printer (or any printer on your Wi-Fi or USB) in Settings > Printers, and print from Chrome, Notepad, Photos and Files. Google Voice, BookScout and TeenWork are in Ember Store and open in their own app windows. Also includes everything in 2.23.",
+ "version": "2.25",
+ "notes": "EmberOS now blocks ads and trackers in every app, Chrome included (Settings > Privacy and security). Keep any window on top (Windows key + Ctrl + T), pick a color from anywhere on the screen (Windows key + Shift + C), copy text from the screen (Windows key + Shift + T) and keep your PC awake from Quick settings. If an update ever causes trouble, go back to the earlier version any time in Settings > EmberOS update. And see how EmberOS compares to Windows in Settings > EmberOS vs Windows. Also includes everything in 2.24.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.24/SYSTEM.SFS",
-   "size": 1112104960,
-   "sha256": "dcfed47256c381f53ab6fc29b533d8db502748c9e15e5b2c90f6ded73ef45f64",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.25/SYSTEM.SFS",
+   "size": 1121947648,
+   "sha256": "53dad26a17a619a9845b3863f08d23e9f9890f240cb7c874c94d29c65ed341ff",
    "parts": 12,
    "part_size": 99614720
   },
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.24/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.25/VERSION.TXT",
    "size": 5,
-   "sha256": "c7a39efbc03b98258f15e69e3c4f3619160d7be695440c84d163699bf21f8356"
+   "sha256": "471f6bf30a20e8bb73214c4002c80e002bd7aa376dc3ec35290dd58f235740f2"
   }
  ]
 }
