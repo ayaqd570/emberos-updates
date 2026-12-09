@@ -1,12 +1,12 @@
 {
  "version": "2.23",
- "notes": "Dev Home for coding: start a project from a template, copy one from GitHub, sign in to GitHub, and get languages like Python, Java, C#, Go and Rust in one click. Windows programs you install now show up in Start like real apps. The Terminal opens PowerShell and Command Prompt and understands Windows commands like dir, ipconfig and tasklist. More coding and tech apps in Ember Store. The Chess Lab has puzzles with a rating, Game Review that shows your best moves and mistakes, clocks, opening names and sounds. Ember AI can make coding projects and open chess. Also includes everything in 2.22.",
+ "notes": "Windows-style Spotlight wallpapers with a new photo every day. Claude and Duolingo are real apps with their own windows and icons. A volume bar shows when you press the volume keys. EmberOS asks for your PIN when it starts, after the screen turns off and when the PC sleeps. Settings can restart the PC into Windows. Text is sized for your screen like Windows. Taskbar previews stay open so you can close several windows. A new Pixel Lab that works with the mouse. Chess Lab opens on a home screen with Play, Puzzles and Game Review. Plus Dev Home for coding, Windows programs in Start, and PowerShell and Command Prompt in the Terminal.",
  "files": [
   {
    "name": "SYSTEM.SFS",
    "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.23/SYSTEM.SFS",
-   "size": 951463936,
-   "sha256": "9ffd21784c0bb1d807070c800782e7e1bf5d684ac7faf5563666e2c4a1ada551",
+   "size": 951496704,
+   "sha256": "b1fd741fcc20ed35cd2e88f801f853a1180a450252e4e0f1ea146d392d8298dd",
    "parts": 10,
    "part_size": 99614720
   },
