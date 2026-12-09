@@ -1,12 +1,12 @@
 {
- "version": "2.22",
- "notes": "Snap layouts: put windows in halves, thirds or quarters (press Windows + Z, or drag a window to a corner), and EmberOS offers your other windows to fill the rest. A new Clock app with alarms, timers, a stopwatch, world clock and focus sessions. Record your screen with Windows + Alt + R. Start now finds your files and answers things like \"5 km in miles\" or \"time in Tokyo\". Settings has a search box, and you can pick apps that open when EmberOS starts. Ember AI can set timers and alarms and arrange your windows.",
+ "version": "2.23",
+ "notes": "Windows-style Spotlight wallpapers with a new photo every day. Claude and Duolingo are real apps with their own windows and icons. A volume bar shows when you press the volume keys. EmberOS asks for your PIN when it starts, after the screen turns off and when the PC sleeps. Settings can restart the PC into Windows. Text is sized for your screen like Windows. Taskbar previews stay open so you can close several windows. A new Pixel Lab that works with the mouse. Chess Lab opens on a home screen with Play, Puzzles and Game Review. Plus Dev Home for coding, Windows programs in Start, and PowerShell and Command Prompt in the Terminal.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.22/SYSTEM.SFS",
-   "size": 944713728,
-   "sha256": "a6faf2476192a212b8205a0a551d097f5b6dd86699441c0e29dabce5b3132902",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.23/SYSTEM.SFS",
+   "size": 951496704,
+   "sha256": "b1fd741fcc20ed35cd2e88f801f853a1180a450252e4e0f1ea146d392d8298dd",
    "parts": 10,
    "part_size": 99614720
   },
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.22/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.23/VERSION.TXT",
    "size": 5,
-   "sha256": "956d8634f5c41d1718d4ce401bbc261956df941ec5524225d3d7d31f479e2a49"
+   "sha256": "4c2d7fdbf0c523fe3bd2abe1fc6547a943f30ee28e26916d37ed6f6f7c6e8ef8"
   }
  ]
 }
