@@ -1,13 +1,13 @@
 {
- "version": "2.30",
- "notes": "Wi-Fi stays connected: EmberOS now knows the Wi-Fi rules of your country (they were missing, so some routers kept pushing the PC to a channel it thought it couldn't use, and it dropped off), it rejoins your saved network by itself whenever it drops, and clicking the network you're already on no longer disconnects you. Some USB disk boxes lost data with the fast USB driver, which made Chrome and apps close and not open again: EmberOS now uses the safe driver for them. If Chrome ever gets stuck, opening an app starts it again. The system keeps its logs in EMBER/LOGS on the USB drive. Also everything from 2.29: a much better Calculator, Store websites as real apps, and Print Screen copies straight away. This update is about 1.6 GB and restarts the computer once.",
+ "version": "2.31",
+ "notes": "\"Hey Ember\" is much harder to fool: it only wakes up when it clearly hears both words, and it ignores the wake word while music or videos play (you can change both in Settings > Ember AI). It writes down what you say far more accurately, and it shows what it heard for 3 seconds first: say \"cancel\" or click Cancel to stop it, or Change to fix the words. A noise and echo filter cleans up the microphone. Also everything from 2.30 (Wi-Fi and USB drive fixes). This update is about 1.7 GB.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.30/SYSTEM.SFS",
-   "size": 1635696640,
-   "sha256": "4abc993b5e2bb9f36236ad58c7d97877827b07046ecb8ce3b22d250335daaf44",
-   "parts": 17,
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.31/SYSTEM.SFS",
+   "size": 1697636352,
+   "sha256": "d764b1fb68572affe967fa604c4bfe9b64ad354538a1f152f12606bbb40dd608",
+   "parts": 18,
    "part_size": 99614720
   },
   {
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.30/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.31/VERSION.TXT",
    "size": 5,
-   "sha256": "d0f0b2c07930d0b6dc8f62ab17f44be4229d5c23478beae36331e5b7b48d24ed"
+   "sha256": "fa28c949996db275b0c92bcb22dd166bfdc97ae890320dd27e3f6da9cd623b16"
   }
  ]
 }
