@@ -1,32 +1,32 @@
 {
- "version": "2.24",
- "notes": "Talk to Ember AI: say \"Hey Ember\" any time, or press Windows + H, and it answers out loud. It works on this PC without internet. Drag Ember AI anywhere, make it bigger or smaller, or minimize it to a small bubble that stays out of your way. Add your Brother printer (or any printer on your Wi-Fi or USB) in Settings > Printers, and print from Chrome, Notepad, Photos and Files. Google Voice, BookScout and TeenWork are in Ember Store and open in their own app windows. Also includes everything in 2.23.",
+ "version": "2.27",
+ "notes": "Fixes EmberOS's weak spots. \"Will it run?\" tells you if a Windows game or program works before you try, and suggests a good swap if it doesn't. Windows games run better with a newer game layer, and \"Fix with Windows parts\" adds missing Microsoft pieces in one click. Word, Excel and PowerPoint style apps now come built in, with the Office-style ribbon, and save as .docx, .xlsx and .pptx. Newer drivers for Wi-Fi, graphics, printers and scanners, plus a Devices page. A new Speed page can load EmberOS into memory so it runs fast even from a USB, and warns you if the USB is in a slow port. Every app now has minimize, maximize and close buttons. This update is about 1.6 GB. Also includes everything in 2.25 and 2.26.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.24/SYSTEM.SFS",
-   "size": 1112104960,
-   "sha256": "dcfed47256c381f53ab6fc29b533d8db502748c9e15e5b2c90f6ded73ef45f64",
-   "parts": 12,
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.27/SYSTEM.SFS",
+   "size": 1634779136,
+   "sha256": "28ee95c368072fd04d0824587ef7d7d72faf243b945de021cbea3b21283b2cfb",
+   "parts": 17,
    "part_size": 99614720
   },
   {
    "name": "VMLINUZ",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.11/VMLINUZ",
-   "size": 12179392,
-   "sha256": "f080f76ab2012d27d408635dab803f4cda43f706639c8f98515702762df60b2d"
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.27/VMLINUZ",
+   "size": 14505920,
+   "sha256": "954e792b6f3772e3e73ce4b91dd1ef322cbbc0f330249c79c831ae0c8ce0a6b0"
   },
   {
    "name": "INITRD",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.20/INITRD",
-   "size": 12022888,
-   "sha256": "e8609000e65493058d3768fbe263019c2a3c76c5186ca0d028db87d24340a587"
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.27/INITRD",
+   "size": 13150414,
+   "sha256": "a0f3641fc6a842e6957eb34c05a57ef350bc0bb5b1aef8f1f6e32193b046bc48"
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.24/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.27/VERSION.TXT",
    "size": 5,
-   "sha256": "c7a39efbc03b98258f15e69e3c4f3619160d7be695440c84d163699bf21f8356"
+   "sha256": "feec49123a936c60cdcb632717828befb2775eaa0e931ee31167a41c56704107"
   }
  ]
 }
