@@ -1,12 +1,12 @@
 {
- "version": "2.29",
- "notes": "Print Screen copies your picture straight away, so you can paste it anywhere, and it stays copied until you copy something else. Websites you add from the Ember Store (Google Voice, Chess.com and more) are now real apps: their own window, their own icon in Start and on the taskbar, not a Chrome tab. A much better Calculator: square root, squares, powers and roots are easy to find, sums follow the right order (2 + 3 × 4 = 14), a memory list, History and Memory tabs, a Currency converter with today's rates, more unit converters with a keypad, and full keyboard control. This update is about 1.6 GB.",
+ "version": "2.30",
+ "notes": "Wi-Fi stays connected: EmberOS now knows the Wi-Fi rules of your country (they were missing, so some routers kept pushing the PC to a channel it thought it couldn't use, and it dropped off), it rejoins your saved network by itself whenever it drops, and clicking the network you're already on no longer disconnects you. Some USB disk boxes lost data with the fast USB driver, which made Chrome and apps close and not open again: EmberOS now uses the safe driver for them. If Chrome ever gets stuck, opening an app starts it again. The system keeps its logs in EMBER/LOGS on the USB drive. Also everything from 2.29: a much better Calculator, Store websites as real apps, and Print Screen copies straight away. This update is about 1.6 GB and restarts the computer once.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.29/SYSTEM.SFS",
-   "size": 1635909632,
-   "sha256": "afa0e99ad56ae2fc426b29ed1f845a512f05f6dfe5b3e9e8d33a249b881c4341",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.30/SYSTEM.SFS",
+   "size": 1635696640,
+   "sha256": "4abc993b5e2bb9f36236ad58c7d97877827b07046ecb8ce3b22d250335daaf44",
    "parts": 17,
    "part_size": 99614720
   },
@@ -18,15 +18,15 @@
   },
   {
    "name": "INITRD",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.27/INITRD",
-   "size": 13150414,
-   "sha256": "a0f3641fc6a842e6957eb34c05a57ef350bc0bb5b1aef8f1f6e32193b046bc48"
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.30/INITRD",
+   "size": 13155852,
+   "sha256": "d19ef6332e99e65d643e141c993f72d8b69b42343445ae86f021be447978d4f1"
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.29/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.30/VERSION.TXT",
    "size": 5,
-   "sha256": "ec82d4ced9fa1fb7a81d67e6559af505df8c885efe8ecac580602e41933ac835"
+   "sha256": "d0f0b2c07930d0b6dc8f62ab17f44be4229d5c23478beae36331e5b7b48d24ed"
   }
  ]
 }
