@@ -1,12 +1,12 @@
 {
- "version": "2.28",
- "notes": "EmberOS remembers your Wi-Fi networks and devices and connects to them by itself, like Windows: saved networks join when they're in range (also after a restart), and Bluetooth headphones, speakers, mice and keyboards you paired connect again when you turn them on. Everything you save is written to the USB drive straight away, so it isn't lost if the PC is switched off at the button. Settings > Network lists your saved networks. Open your Windows files: Files now shows Windows (C:) with your Windows Desktop, Documents, Downloads and Pictures. Claude and Duolingo always open in their own window. Chess puzzles: almost 29,000 puzzles, try again after a mistake, streak bonus points and harder puzzles as you improve. Volume can go up to 150%. The key that wakes the lock screen no longer goes into your PIN. This update is about 1.6 GB.",
+ "version": "2.29",
+ "notes": "Print Screen copies your picture straight away, so you can paste it anywhere, and it stays copied until you copy something else. Websites you add from the Ember Store (Google Voice, Chess.com and more) are now real apps: their own window, their own icon in Start and on the taskbar, not a Chrome tab. A much better Calculator: square root, squares, powers and roots are easy to find, sums follow the right order (2 + 3 × 4 = 14), a memory list, History and Memory tabs, a Currency converter with today's rates, more unit converters with a keypad, and full keyboard control. This update is about 1.6 GB.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.28/SYSTEM.SFS",
-   "size": 1635880960,
-   "sha256": "61f652034a6e62b76ff59cf1ad0124f0cac3d3e8a0b709f01ca97be29fca73d8",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.29/SYSTEM.SFS",
+   "size": 1635909632,
+   "sha256": "afa0e99ad56ae2fc426b29ed1f845a512f05f6dfe5b3e9e8d33a249b881c4341",
    "parts": 17,
    "part_size": 99614720
   },
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.28/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.29/VERSION.TXT",
    "size": 5,
-   "sha256": "19665c22e6e4f27b0b855ba2bf5873d4619ee970fcb76bcc4fc1f25384e7cea9"
+   "sha256": "ec82d4ced9fa1fb7a81d67e6559af505df8c885efe8ecac580602e41933ac835"
   }
  ]
 }
