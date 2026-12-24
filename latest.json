@@ -1,12 +1,12 @@
 {
- "version": "2.31",
- "notes": "\"Hey Ember\" is much harder to fool: it only wakes up when it clearly hears both words, and it ignores the wake word while music or videos play (you can change both in Settings > Ember AI). It writes down what you say far more accurately, and it shows what it heard for 3 seconds first: say \"cancel\" or click Cancel to stop it, or Change to fix the words. A noise and echo filter cleans up the microphone. Also everything from 2.30 (Wi-Fi and USB drive fixes). This update is about 1.7 GB.",
+ "version": "2.32",
+ "notes": "New: To Do, an advanced to-do list and tracker. Make lists, plan My Day, add due dates, reminders that pop up even when the app is closed, steps, tags, priorities and repeating tasks. Drag tasks on a board (To do, Doing, Done), time what you work on, and see your progress, streaks and a daily goal. Today's tasks also show in Widgets, and Ember AI can add tasks for you. This update is about 1.7 GB.",
  "files": [
   {
    "name": "SYSTEM.SFS",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.31/SYSTEM.SFS",
-   "size": 1697636352,
-   "sha256": "d764b1fb68572affe967fa604c4bfe9b64ad354538a1f152f12606bbb40dd608",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.32/SYSTEM.SFS",
+   "size": 1697710080,
+   "sha256": "a566f1c466ea45a08dde0b048b480a06cf4318876cdabfbc6ed2c5776c3418d4",
    "parts": 18,
    "part_size": 99614720
   },
@@ -24,9 +24,9 @@
   },
   {
    "name": "VERSION.TXT",
-   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.31/VERSION.TXT",
+   "url": "https://raw.githubusercontent.com/ayaqd570/emberos-updates/main/v2.32/VERSION.TXT",
    "size": 5,
-   "sha256": "fa28c949996db275b0c92bcb22dd166bfdc97ae890320dd27e3f6da9cd623b16"
+   "sha256": "8b082fb8a477413f28045d01e0492cdd8aae2410c9bd021f0a28ebf71400c851"
   }
  ]
 }
